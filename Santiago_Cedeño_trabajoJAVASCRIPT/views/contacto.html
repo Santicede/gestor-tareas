@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- Logotipo o Nombre de la Página -->
+    <header>
+        <div class="logo">
+            <h1><a href="index.html">CONTACTO</a></h1>
+        </div>
+    </header>
+
+    <!-- Barra de navegación fija -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sección de contacto -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Si tienes alguna pregunta, no dudes en ponerte en contacto con nosotros mediante el siguiente formulario:</p>
+
+        <!-- Formulario de contacto -->
+        <form action="enviar.php" method="POST" id="form-contacto">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono" required>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="social-media">
+                <a href="https://facebook.com" target="_blank"><img src="../images/facebook-logo.png" width="200" height="200" alt="Facebook"></a>
+                <a href="https://twitter.com" target="_blank"><img src="../images/twitter-logo.png" width="200" height="200"alt="Twitter"></a>
+                <a href="https://instagram.com" target="_blank"><img src="../images/instagram-logo.png"width="200" height="200" alt="Instagram"></a>
+            </div>
+            <div class="company-info">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3026.639498391452!2d-3.774119122620786!3d40.659876471401624!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd417dda2c9ae2ef%3A0xc70e6f15f3e88f0d!2sC.%20de%20las%20Plater%C3%ADas%2C%2010%2C%2028770%20Colmenar%20Viejo%2C%20Madrid!5e0!3m2!1ses!2ses!4v1739903991901!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <p>Dirección: Calle De Las Platerias 10 , Madrid, España</p>
+                <a href="aviso-legal.html">Aviso Legal</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

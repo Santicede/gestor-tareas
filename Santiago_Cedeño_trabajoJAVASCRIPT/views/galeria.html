@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/script.js" defer></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css">
+</head>
+<body>
+    <header>
+        <h1>Galería de Imágenes</h1>
+    </header>
+    <nav class="navbar">
+        <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+    <section id="galeria">
+        <h2>Nuestra Galería</h2>
+        <div class="gallery-container">
+            
+            <a href="../images/img1.jpg" data-lightbox="gallery" data-title="Imagen 1"><img src="../images/img1.jpg" alt="Imagen 1"></a>
+            <a href="../images/img2.jpg" data-lightbox="gallery" data-title="Imagen 2"><img src="../images/img2.jpg" alt="Imagen 2"></a>
+            <a href="../images/img3.jpg" data-lightbox="gallery" data-title="Imagen 3"><img src="../images/img3.jpg" alt="Imagen 3"></a>
+        </div>
+    </section>
+    <script>
+        $(document).ready(function(){
+            console.log("Galería cargada");
+        });
+    </script>
+</body>
+</html>
+
+
+

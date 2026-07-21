@@ -1,0 +1,220 @@
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #8a191900;
+    color: #000000;
+    line-height: 1.6;
+}
+
+/* Logotipo o Nombre de la Página */
+header {
+    background-color: #0044ff;
+    color: rgb(0, 0, 0);
+    padding: 10px 0;
+    text-align: center;
+}
+
+header .logo a {
+    color: rgb(0, 0, 0);
+    font-size: 2rem;
+    text-decoration: none;
+}
+
+/* Barra de navegación fija */
+.navbar {
+    background-color: #00c3ff;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+  
+}
+
+.navbar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar ul li {
+    margin: 0 15px;
+}
+
+.navbar ul li a {
+    color: rgb(0, 0, 0);
+    font-size: 1.1rem;
+    padding: 15px;
+    text-decoration: none;
+}
+
+.navbar ul li a:hover {
+    background-color: #ffffff;
+}
+
+/* Añadimos un espacio extra en las secciones cuando se hace scroll hacia ellas */
+section {
+    padding-top: 60px; /* Ajusta este valor según la altura de tu barra de navegación */
+}
+
+/* Sección de contacto, presupuesto y galería */
+#contacto, #presupuesto, #galeria {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+/* Estilo para el formulario de contacto y presupuesto */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form label {
+    font-weight: bold;
+}
+
+form input, form select, form textarea {
+    padding: 10px;
+    border: 1px solid #00c3ff;
+    border-radius: 5px;
+    width: 100%;
+}
+
+form button {
+    background-color: #00c3ff;
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #ffffff;
+}
+
+/* Sección de galería */
+#galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+#galeria img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgb(255, 0, 0);
+    transition: transform 0.3s;
+}
+
+#galeria img:hover {
+    transform: scale(1.05);
+}
+
+/* Sección de presupuesto */
+#presupuesto-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#presupuesto-form input[type="text"], 
+#presupuesto-form input[type="email"],
+#presupuesto-form input[type="number"],
+#presupuesto-form select {
+    padding: 10px;
+    border: 1px solid #00c3ff;
+    border-radius: 5px;
+    width: 100%;
+}
+
+#presupuesto-form input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+#presupuesto-form label {
+    font-weight: bold;
+}
+
+#presupuesto-form button {
+    background-color: #00c3ff;
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#presupuesto-form button:hover {
+    background-color: #ffffff;
+}
+
+/* Estilo para el total del presupuesto */
+#presupuesto-total {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #000000;
+}
+
+/* Footer */
+footer {
+    background-color: #0044ff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+footer .social-media a {
+    margin: 0 10px;
+}
+
+footer .company-info p {
+    margin: 5px 0;
+}
+
+footer .company-info a {
+    color: rgb(255, 0, 0);
+    font-size: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    footer .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+    }
+
+    .navbar ul li {
+        margin: 10px 0;
+    }
+
+    #galeria {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #presupuesto-form {
+        max-width: 90%;
+        margin: 0 auto;
+    }
+}

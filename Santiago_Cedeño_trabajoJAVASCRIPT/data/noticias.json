@@ -1,0 +1,25 @@
+{
+  "noticias": [
+    {
+      "titulo": "Apple presenta el MacBook Pro de 16 pulgadas, el mejor portátil profesional del mundo",
+      "descripcion": "El nuevo MacBook Pro ofrece una espectacular pantalla Retina de 16 pulgadas, hasta un 80 % más de rendimiento y el nuevo teclado Magic Keyboard , mas informacion en el enlace. ",
+      "link": "https://www.apple.com/es/newsroom/2019/11/apple-introduces-16-inch-macbook-pro-the-worlds-best-pro-notebook",
+      "fecha": "2025-02-18",
+      "categoria": "Tecnología"
+    },
+    {
+      "titulo": "Portatil Huawei",
+      "descripcion": "Huawei presenta el MateBook D 16 2024 13th Gen Core i5 16GB+1TB Windows 11 Home16 pulgadas Gris Espacial, mas informacion en el enlace.",
+      "link": "https://consumer.huawei.com/es/laptops/matebook-d-16-2024/buy/?skuCode=803401150004703&gad_source=1&gclid=Cj0KCQiA_NC9BhCkARIsABSnSTZYIQqQDMJPuVfLPd0EikVdet0GF5nbLWydq8xIkfJ0Y8u_ciNyyEQaAt0PEALw_wcB",
+      "fecha": "2025-02-18",
+      "categoria": "Tecnologia"
+    },
+    {
+      "titulo": "Portatil MSI Gaming ",
+      "descripcion": "MSI presenta el portatil Gaming Vector 16 HX A14VHG-816ES, mas informacion en el enlace.",
+      "link": "https://es-store.msi.com/products/vector-16-hx-a14vhg-816es-portatiles?variant=44759181885618&tm_source=google&utm_medium=cpc&utm_campaign=ES_PMAX_NB&gad_source=1&gclid=Cj0KCQiA_NC9BhCkARIsABSnSTZzeSaG9ur7iBJm3Osu2Ha2DWPNgUDdsY_sDpp7DzV2sZIXNqyxkJIaAiRAEALw_wcB",
+      "fecha": "2025-02-18",
+      "categoria": "tecnologia"
+    }
+  ]
+}

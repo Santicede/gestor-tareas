@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presupuesto</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/script.js" defer></script> 
+</head>
+<body>
+    <header>
+        <h1>Solicitud de Presupuesto</h1>
+    </header>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+            <li><a href="presupuesto.html">Presupuesto</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <section id="presupuesto">
+        <h2>Datos de Contacto</h2>
+        <form id="presupuesto-form">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" maxlength="15" required>
+
+            <label for="apellidos">Apellidos:</label>
+            <input type="text" id="apellidos" name="apellidos" maxlength="40" required>
+
+            <label for="telefono">Teléfono:</label>
+            <input type="text" id="telefono" name="telefono" maxlength="9" required>
+
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <h2>Selecciona tu presupuesto</h2>
+
+            <label for="producto">Producto:</label>
+            <select id="producto" name="producto">
+                <option value="100">Producto A - $100</option>
+                <option value="200">Producto B - $200</option>
+                <option value="300">Producto C - $300</option>
+            </select>
+
+            <label for="plazo">Plazo (meses):</label>
+            <input type="number" id="plazo" name="plazo" min="1" max="24" value="1">
+
+            <h3>Extras</h3>
+            <input type="checkbox" id="extra1" name="extras" value="20"> <label for="extra1">Extra 1 (+$20)</label><br>
+            <input type="checkbox" id="extra2" name="extras" value="50"> <label for="extra2">Extra 2 (+$50)</label><br>
+            <input type="checkbox" id="extra3" name="extras" value="30"> <label for="extra3">Extra 3 (+$30)</label><br>
+
+            <h3>Presupuesto Final</h3>
+            <p id="presupuesto-total">$0</p>
+
+            <label>
+                <input type="checkbox" id="condiciones" required> Acepto las condiciones de privacidad
+            </label>
+
+            <button type="submit">Enviar</button>
+            <button type="reset">Restablecer</button>
+        </form>
+    </section>
+
+</body>
+</html>
+
